@@ -13,6 +13,16 @@ Skills for AI coding agents (Claude Code, OpenBot and any tool that reads `SKILL
 | [web-ui-evidence-review](skills/web-ui-evidence-review/SKILL.md) | UI review with measured contrast, fallbacks, forms, scroll A/B and regressions | Findings with proof and severity; no false alarms |
 | [safe-push-deploy](skills/safe-push-deploy/SKILL.md) | Push to an auto-deploying main branch with checks before and after | No secret leaks, no broken deploys, verified live result |
 
+### Data checks
+
+| Skill | What it does |
+|---|---|
+| [deep-data-review](skills/deep-data-review/SKILL.md) | Judgment review of a generated Excel/CSV file against its sources, catching silent errors |
+| [source-crosscheck](skills/source-crosscheck/SKILL.md) | Compare a converted dataset with its original files and report mismatches by type |
+| [thai-pdf-extract](skills/thai-pdf-extract/SKILL.md) | Extract text and tables from Thai PDFs on macOS without OCR, fixing broken Thai text |
+
+They save tokens by catching bad data once, before anyone builds on it.
+
 ### Adapted from obra/superpowers
 
 | Skill | What it does |
