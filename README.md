@@ -13,18 +13,34 @@ Skills for AI coding agents (Claude Code, OpenBot and any tool that reads `SKILL
 | [web-ui-evidence-review](skills/web-ui-evidence-review/SKILL.md) | UI review with measured contrast, fallbacks, forms, scroll A/B and regressions | Findings with proof and severity; no false alarms |
 | [safe-push-deploy](skills/safe-push-deploy/SKILL.md) | Push to an auto-deploying main branch with checks before and after | No secret leaks, no broken deploys, verified live result |
 
+### Adapted from obra/superpowers
+
+| Skill | What it does |
+|---|---|
+| [brainstorming](skills/superpowers/brainstorming/SKILL.md) | Turn an idea into an agreed design before building |
+| [writing-plans](skills/superpowers/writing-plans/SKILL.md) | Write a step-by-step plan from a spec before touching code |
+| [test-driven-development](skills/superpowers/test-driven-development/SKILL.md) | Write the failing test first, then the code |
+| [systematic-debugging](skills/superpowers/systematic-debugging/SKILL.md) | Find the root cause before proposing a fix |
+| [requesting-code-review](skills/superpowers/requesting-code-review/SKILL.md) | Ask for a review that checks the work against the requirements |
+| [receiving-code-review](skills/superpowers/receiving-code-review/SKILL.md) | Verify review feedback before acting on it |
+| [verification-before-completion](skills/superpowers/verification-before-completion/SKILL.md) | Run the checks and read the output before saying "done" |
+
+They save tokens by cutting wrong turns: plan first, fix the real cause, prove it works.
+
 ## Install
 
 Copy a skill folder into your agent's skills folder, for example:
 
 ```bash
 cp -R skills/ponytail ~/.claude/skills/
+cp -R skills/superpowers/systematic-debugging ~/.claude/skills/
 ```
 
 ## Credits
 
 - `caveman` is based on the idea of [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman), rewritten.
+- `skills/superpowers/` is adapted from [obra/superpowers](https://github.com/obra/superpowers) (MIT, Copyright (c) 2025 Jesse Vincent). Each folder keeps its original LICENSE.
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). Skills under `skills/superpowers/` keep their own MIT license.
